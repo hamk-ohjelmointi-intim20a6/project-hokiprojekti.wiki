@@ -1,4 +1,3 @@
-# Pelaajien nimien tarkastelu ja muokkaaminen 
 ## Tavoite 
 Käyttäjä pystyy tarkastelemaan syötettyjen pelaajien nimiä ja tarvittaessa muokkaamaan niitä 
 

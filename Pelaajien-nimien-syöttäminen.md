@@ -1,4 +1,3 @@
-# Pelaajien nimien syöttäminen 
 ## Tavoite 
 Käyttäjä pystyy syöttämään ohjelmaan pelaajien nimet ja ne tallentuvat johonkin 
 

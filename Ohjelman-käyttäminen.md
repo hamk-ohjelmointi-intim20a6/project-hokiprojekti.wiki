@@ -1,5 +1,3 @@
-# Ohjelman käyttäminen 
-
 ## Tavoite 
 Käyttäjä voi aloittaa ohjelman käyttämisen päävalikosta 
 

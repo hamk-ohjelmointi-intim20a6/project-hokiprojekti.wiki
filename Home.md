@@ -1,3 +1,5 @@
+# Otteluohjelmageneraattori
+
 Asiakas tarvitsee ohjelman, joka luo otteluohjelman annettujen pelaajien mukaan.
 
 Toivottavat ominaisuudet

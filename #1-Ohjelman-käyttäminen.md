@@ -6,22 +6,11 @@ Ohjelman käyttöliittymässä tulee olla päävalikko
 
 Valikosta löytyy kohdat:		
 - uusi peli (luo uuden tiedoston johon tiedot tallennetaan) 
-
--> syötä pelaajien nimet 
-
--> valitse turnaustyypiksi 1 vs. 1 
-
--> valitse pelikierrosten määrä 
-
--> näytä valitut tiedot 
-
-- muokkaa pelaajien nimiä 
-
-- muokkaa turnaustyyppiä 
-
-- muokkaa kierrosten määrää 
-
--> generoi otteluohjelma 
+ -> syötä pelaajien nimet 
+  - tarkastele / muokkaa pelaajien nimiä
+ -> valitse turnaustyypiksi 1 vs. 1 
+ -> valitse pelikierrosten määrä 
+ -> generoi otteluohjelma 
 
 - selaa vanhoja otteluohjelmia 
 

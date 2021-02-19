@@ -18,7 +18,7 @@ Ohjelma ottaa tämän tiedon huomioon otteluohjelmaa generoidessa
 
 Ohjelmaan ei pysty valitsemaan turnaustyypiksi 1 vs. 1 
 
-Ohjelma ei ota  
+Ohjelma ei ota tätä huomioon otteluohjelmaa generoidessa 
 
 ## Kuvaus käyttötapauksesta 
 
